@@ -1,0 +1,33 @@
+[2.277s] Invoking command in '/home/user/ros2_ws/src/yolo_pose_ros2': PYTHONPATH=/home/user/ros2_ws/build/yolo_pose_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pose_ros2 build --build-base /home/user/ros2_ws/build/yolo_pose_ros2/build install --record /home/user/ros2_ws/build/yolo_pose_ros2/install.log --single-version-externally-managed install_data
+[2.561s] running egg_info
+[2.578s] creating ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info
+[2.578s] writing ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/PKG-INFO
+[2.579s] writing dependency_links to ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/dependency_links.txt
+[2.579s] writing entry points to ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/entry_points.txt
+[2.580s] writing requirements to ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/requires.txt
+[2.580s] writing top-level names to ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/top_level.txt
+[2.580s] writing manifest file '../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/SOURCES.txt'
+[2.618s] reading manifest file '../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/SOURCES.txt'
+[2.619s] writing manifest file '../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info/SOURCES.txt'
+[2.619s] running build
+[2.619s] running build_py
+[2.619s] creating /home/user/ros2_ws/build/yolo_pose_ros2/build/lib/yolo_pose_ros2
+[2.619s] copying yolo_pose_ros2/__init__.py -> /home/user/ros2_ws/build/yolo_pose_ros2/build/lib/yolo_pose_ros2
+[2.619s] copying yolo_pose_ros2/pose_node.py -> /home/user/ros2_ws/build/yolo_pose_ros2/build/lib/yolo_pose_ros2
+[2.620s] running install
+[2.624s] running install_lib
+[2.643s] creating /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2
+[2.643s] copying /home/user/ros2_ws/build/yolo_pose_ros2/build/lib/yolo_pose_ros2/__init__.py -> /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2
+[2.643s] copying /home/user/ros2_ws/build/yolo_pose_ros2/build/lib/yolo_pose_ros2/pose_node.py -> /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2
+[2.644s] byte-compiling /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2/__init__.py to __init__.cpython-310.pyc
+[2.644s] byte-compiling /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2/pose_node.py to pose_node.cpython-310.pyc
+[2.645s] running install_data
+[2.645s] creating /home/user/ros2_ws/install/yolo_pose_ros2/share/ament_index/resource_index/packages
+[2.645s] copying resource/yolo_pose_ros2 -> /home/user/ros2_ws/install/yolo_pose_ros2/share/ament_index/resource_index/packages
+[2.646s] copying package.xml -> /home/user/ros2_ws/install/yolo_pose_ros2/share/yolo_pose_ros2
+[2.646s] running install_egg_info
+[2.664s] Copying ../../build/yolo_pose_ros2/yolo_pose_ros2.egg-info to /home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages/yolo_pose_ros2-0.0.0-py3.10.egg-info
+[2.665s] running install_scripts
+[2.702s] Installing yolo_pose_node script to /home/user/ros2_ws/install/yolo_pose_ros2/lib/yolo_pose_ros2
+[2.703s] writing list of installed files to '/home/user/ros2_ws/build/yolo_pose_ros2/install.log'
+[2.726s] Invoked command in '/home/user/ros2_ws/src/yolo_pose_ros2' returned '0': PYTHONPATH=/home/user/ros2_ws/build/yolo_pose_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/yolo_pose_ros2/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pose_ros2 build --build-base /home/user/ros2_ws/build/yolo_pose_ros2/build install --record /home/user/ros2_ws/build/yolo_pose_ros2/install.log --single-version-externally-managed install_data

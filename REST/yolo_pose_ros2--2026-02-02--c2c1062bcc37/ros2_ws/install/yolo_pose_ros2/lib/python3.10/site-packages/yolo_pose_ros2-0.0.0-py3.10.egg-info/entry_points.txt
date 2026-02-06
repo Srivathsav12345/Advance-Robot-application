@@ -1,0 +1,2 @@
+[console_scripts]
+yolo_pose_node = yolo_pose_ros2.pose_node:main
